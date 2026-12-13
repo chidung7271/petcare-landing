@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#149a8c" />
+  <meta name="description"
+    content="PetCare - Đồ án Thiết kế UX/UI: Trải nghiệm chăm sóc thú cưng toàn diện, sổ sức khỏe điện tử, cấp cứu SOS 1 chạm, bản đồ phòng khám 24/7 và trợ lý AI thú y." />
+  <meta property="og:title" content="PetCare — Thiết Kế Trải Nghiệm Chăm Sóc Thú Cưng (UX/UI Showcase)" />
+  <meta property="og:description"
+    content="Landing page giới thiệu sản phẩm PetCare: Nghiên cứu trải nghiệm người dùng, Design System chuẩn y tế thú y và giao diện Mobile-First thực tế." />
+  <meta property="og:image" content="./assets/logo.png" />
+  <meta property="og:type" content="website" />
+  <title>PetCare — Thiết Kế Trải Nghiệm Chăm Sóc Thú Cưng (UX/UI Project)</title>
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="apple-touch-icon" href="./assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Top Live Product Ribbon -->
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-left">
+        <span class="pulse-dot"></span>
+        <span><strong>Dự án Thiết kế UX/UI • PetCare:</strong> Sản phẩm thực tế đã triển khai &amp; vận hành trực
+          tuyến</span>
+      </div>
+      <div class="ribbon-links">
+        <a href="https://petcare.chidung7271.id.vn" target="_blank" rel="noopener noreferrer">Trải nghiệm App trực tiếp
+          ↗</a>
+        <span class="sep">•</span>
+        <a href="#design-system">Xem Design System ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="PetCare Home">
+        <img src="./assets/logo.png" alt="Logo PetCare" class="brand-logo" />
+        <div class="brand-meta">
+          <span class="brand-title">PetCare</span>
+          <span class="brand-tag">Healthy Pets • Happy Lives</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#problems">Bài toán UX</a>
+        <a href="#features">Trải nghiệm</a>
+        <a href="#design-system">Design System</a>
+        <a href="#showcase">Giao diện UI</a>
+        <a href="#team">Thành viên</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Chuyển đổi giao diện Sáng / Tối"
+          title="Đổi giao diện Sáng / Tối">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+        <a href="https://github.com/chidung7271/vku-petcare" target="_blank" rel="noopener noreferrer"
+          class="btn btn-outline btn-sm nav-github">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56C20.22 21.38 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://petcare.chidung7271.id.vn" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary btn-sm">
+          <span>Trải nghiệm ngay</span>
+        </a>
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Mở menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="#problems">Bài toán UX</a>
+      <a href="#features">9 Trải nghiệm cốt lõi</a>
+      <a href="#design-system">Hệ thống Design System</a>
+      <a href="#showcase">Giao diện UI thực tế</a>
+      <a href="#team">Thành viên thực hiện</a>
+      <div class="drawer-cta">
+        <a href="https://petcare.chidung7271.id.vn" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Mở
+          ứng dụng PetCare</a>
+        <a href="https://github.com/chidung7271/vku-petcare" target="_blank" rel="noopener noreferrer"
+          class="btn btn-outline">Xem GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">
+            <span class="pill-badge">Thiết kế UX/UI</span>
+            <span>Case Study &amp; Live Product</span>
+          </div>
+
+          <h1 class="hero-title">
+            Trợ Lý Chăm Sóc Thú Cưng Toàn Diện &amp; <span class="text-gradient">Cấp Cứu 24/7</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>PetCare</strong> được thiết kế theo tư duy lấy người dùng và sự an toàn của thú cưng làm trung tâm:
+            tối ưu thao tác một tay trên di động, giảm tải tâm lý khi cấp cứu khẩn cấp với nút SOS 1 chạm, sổ y bạ trực
+            quan, định vị phòng khám GPS và trợ lý AI bác sĩ thú y tiếng Việt.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://petcare.chidung7271.id.vn" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-lg">
+              <span>Trải Nghiệm Live App</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#design-system" class="btn btn-outline btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                <path
+                  d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+              </svg>
+              <span>Khám Phá Design System</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-bar">
+            <div class="trust-stat">
+              <strong>12</strong>
+              <span>Màn hình Mobile-First</span>
+            </div>
+            <div class="divider-v"></div>
+            <div class="trust-stat">
+              <strong>1 chạm</strong>
+              <span>Kích hoạt Cấp cứu SOS</span>
+            </div>
+            <div class="divider-v"></div>
+            <div class="trust-stat">
+              <strong>44px+</strong>
+              <span>Chuẩn vùng chạm tay</span>
+            </div>
+            <div class="divider-v"></div>
+            <div class="trust-stat">
+              <strong>Light/Dark</strong>
+              <span>Bảo vệ mắt ban đêm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Phone Preview -->
+        <div class="hero-visual reveal">
+          <div class="hero-screen-tabs" role="tablist" aria-label="Xem nhanh màn hình ứng dụng">
+            <button class="screen-tab active" data-screen="profile" role="tab" aria-selected="true">Hồ sơ Pet</button>
+            <button class="screen-tab" data-screen="emergency" role="tab" aria-selected="false">Cấp cứu SOS</button>
+            <button class="screen-tab" data-screen="ai" role="tab" aria-selected="false">Trợ lý AI</button>
+            <button class="screen-tab" data-screen="locations" role="tab" aria-selected="false">GPS 24/7</button>
+            <button class="screen-tab" data-screen="lostpet" role="tab" aria-selected="false">Thú lạc</button>
+          </div>
+
+          <div class="phone-stage">
+            <div class="floating-chip chip-top">
+              <span class="chip-icon sos-bg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M12 9v4" />
+                  <path d="M12 17h.01" />
+                  <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                </svg>
+              </span>
+              <div>
+                <strong id="floatingTopTitle">Safety-First UX</strong>
+                <span id="floatingTopDesc">Gọi SOS luôn ghim trên Header</span>
+              </div>
+            </div>
+
+            <div class="phone-bezel">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen-wrap">
+                <img id="heroPhoneScreen" src="./assets/screen-pet-profile.png"
+                  alt="Giao diện Hồ Sơ Thú Cưng trên PetCare" />
+              </div>
+            </div>
+
+            <div class="floating-chip chip-bottom">
+              <span class="chip-icon teal-bg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </span>
+              <div>
+                <strong id="floatingBottomTitle">Thumb-Zone Navigation</strong>
+                <span id="floatingBottomDesc">Thao tác 1 tay mượt mà trên mobile</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UX Research & Pain Points Section -->
+    <section class="section section-muted" id="problems">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nghiên cứu người dùng &amp; Bài toán UX</span>
+          <h2>Từ nỗi đau thực tế đến giải pháp trải nghiệm tinh gọn</h2>
+          <p>Quá trình khảo sát hành vi người nuôi thú cưng cho thấy 4 rào cản trải nghiệm nghiêm trọng cần được giải
+            quyết bằng thiết kế giao diện trực quan.</p>
+        </div>
+
+        <div class="problems-grid">
+          <article class="problem-card reveal">
+            <div class="problem-num">01</div>
+            <h3>Thông tin y tế phân mảnh</h3>
+            <p>Sổ tiêm giấy dễ rách mất, chủ nuôi không nhớ lịch tái tiêm dại hay tẩy giun, dễ bỏ lỡ hoặc tiêm trùng
+              liều.</p>
+            <div class="solution-tag">UX: Sổ y bạ theo thẻ &amp; Nhắc lịch GMT+7</div>
+          </article>
+
+          <article class="problem-card reveal">
+            <div class="problem-num">02</div>
+            <h3>Quá tải nhận thức khi cấp cứu</h3>
+            <p>Khi bé cưng ăn phải bả hay co giật lúc nửa đêm, người dùng hoảng loạn nên không thể đọc văn bản dài hay
+              tìm menu phức tạp.</p>
+            <div class="solution-tag">UX: Nút SOS 1 chạm &amp; Checklist 3 bước</div>
+          </article>
+
+          <article class="problem-card reveal">
+            <div class="problem-num">03</div>
+            <h3>Rủi ro từ mẹo truyền miệng sai</h3>
+            <p>Nhiều chủ nuôi tự cho chó mèo uống Paracetamol gây ngộ độc gan nặng do thiếu kênh hỏi đáp có kiểm soát an
+              toàn.</p>
+            <div class="solution-tag">UX: Cảnh báo đỏ trực quan &amp; AI Guardrail</div>
+          </article>
+
+          <article class="problem-card reveal">
+            <div class="problem-num">04</div>
+            <h3>Tin tìm thú lạc thiếu chuẩn hóa</h3>
+            <p>Đăng tin tìm thú cưng thất lạc trên mạng xã hội thường thiếu ảnh rõ, số liên hệ nổi bật và khó chia sẻ
+              nhanh.</p>
+            <div class="solution-tag">UX: Tạo Poster QR tự động chỉ 30 giây</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Experience / 9 Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Kiến trúc trải nghiệm</span>
+          <h2>9 Phân hệ thiết kế xoay quanh hành trình nuôi thú cưng</h2>
+          <p>Sắp xếp theo tần suất sử dụng thực tế: ưu tiên tối đa các tác vụ khẩn cấp ở vị trí dễ chạm nhất, giảm số
+            bước thao tác xuống mức tối thiểu.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon teal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+            </div>
+            <h3>Chuyển Đổi Đa Hồ Sơ Nhanh</h3>
+            <p>Menu chọn thú cưng ngay trên Header giúp chủ nuôi nhiều bé chuyển đổi qua lại tức thì giữa từng hồ sơ, dị
+              ứng và trạng thái triệt sản.</p>
+            <span class="module-pill">Profile &amp; Switcher UX</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <path d="M14 2v6h6" />
+                <path d="M9 15h6" />
+                <path d="M12 12v6" />
+              </svg>
+            </div>
+            <h3>Sổ Sức Khỏe &amp; Bộ Lọc Chip</h3>
+            <p>Tách rõ từng nhóm Vaccine, Khám bệnh, Tẩy giun, Đơn thuốc bằng thanh chip trượt ngang, tìm kiếm nhanh
+              theo tên thuốc hoặc phòng khám.</p>
+            <span class="module-pill">Medical Passport UI</span>
+          </article>
+
+          <article class="feature-card highlight-sos reveal">
+            <div class="feature-icon red">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </div>
+            <h3>Trung Tâm Cấp Cứu SOS 1 Chạm</h3>
+            <p>Nút SOS trung tâm ở Bottom Nav &amp; Header luôn sẵn sàng. Hiển thị phân cấp nguy hiểm bằng màu sắc,
+              checklist việc cần làm/cần tránh cực rõ.</p>
+            <span class="module-pill sos-pill">Emergency &amp; Safety UX</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 8V4H8" />
+                <rect width="16" height="12" x="4" y="8" rx="2" />
+                <path d="M2 14h2" />
+                <path d="M20 14h2" />
+                <path d="M15 13v2" />
+                <path d="M9 13v2" />
+              </svg>
+            </div>
+            <h3>Giao Diện Hội Thoại AI Thú Y</h3>
+            <p>Tích hợp gợi ý câu hỏi mẫu (Prompt Chips) giúp người dùng không cần gõ nhiều, tự nhận diện hồ sơ thú cưng
+              hiện tại và cảnh báo khi có dấu hiệu nguy kịch.</p>
+            <span class="module-pill">Conversational AI UI</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon teal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>Định Vị Phòng Khám 24/7 Tức Thì</h3>
+            <p>Hiển thị trực quan khoảng cách km, trạng thái mở cửa 24/7 bằng badge màu nổi bật kèm 2 nút hành động
+              chính: Gọi điện ngay &amp; Chỉ đường Google Maps.</p>
+            <span class="module-pill">Location &amp; Action UX</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon orange">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3v18h18" />
+                <path d="m19 9-5 5-4-4-3 3" />
+              </svg>
+            </div>
+            <h3>Biểu Đồ Tăng Trưởng &amp; Kỷ Niệm</h3>
+            <p>Trực quan hóa cân nặng qua biểu đồ kết hợp dòng thời gian ảnh trưởng thành, kèm hộp lưu ý y tế minh bạch
+              để người dùng không hiểu nhầm chẩn đoán.</p>
+            <span class="module-pill">Data Visualization</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+              </svg>
+            </div>
+            <h3>Nhắc Lịch Thông Minh &amp; Push</h3>
+            <p>Thẻ lịch hẹn phân biệt độ ưu tiên bằng nhãn màu, hỗ trợ lặp định kỳ và thông báo đẩy kèm âm thanh giúp
+              chủ nuôi không bỏ sót mũi tiêm.</p>
+            <span class="module-pill">Notification UX</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon navy">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect width="5" height="5" x="3" y="3" rx="1" />
+                <rect width="5" height="5" x="16" y="3" rx="1" />
+                <rect width="5" height="5" x="3" y="16" rx="1" />
+                <path d="M21 16h-3a2 2 0 0 0-2 2v3" />
+                <path d="M21 21v.01" />
+                <path d="M12 7v3a2 2 0 0 1-2 2H7" />
+                <path d="M3 12h.01" />
+                <path d="M12 3h.01" />
+                <path d="M12 16v.01" />
+                <path d="M16 12h1" />
+                <path d="M21 12v.01" />
+                <path d="M12 21v-1" />
+              </svg>
+            </div>
+            <h3>Tìm Thú Lạc &amp; Tạo Poster QR</h3>
+            <p>Thẻ tin nhấn mạnh mức độ khẩn cấp, vị trí mất tích cuối cùng và nút xuất nhanh Poster có mã QR để in dán
+              hoặc chia sẻ cộng đồng.</p>
+            <span class="module-pill">Poster &amp; Share UX</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon teal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Cộng Đồng, Cẩm Nang &amp; Onboarding</h3>
+            <p>Trải nghiệm khách (Guest Mode) cho phép dùng thử ngay không ép đăng nhập, kết hợp kho bài viết, video
+              hướng dẫn và blog chia sẻ.</p>
+            <span class="module-pill">Onboarding &amp; Social UI</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UX/UI Design System Section -->
+    <section class="section section-muted" id="design-system">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Hệ Thống Thiết Kế</span>
+          <h2>Ngôn ngữ thị giác nhất quán, nhân văn &amp; dễ tiếp cận</h2>
+          <p>Toàn bộ giao diện được chuẩn hóa bằng hệ thống Design Tokens (Light &amp; Dark Theme) giúp đảm bảo độ tương
+            phản cao và phản xạ nhanh trong tình huống khẩn cấp.</p>
+        </div>
+
+        <div class="ds-grid">
+          <!-- Color Palette Card -->
+          <div class="ds-card ds-colors reveal">
+            <div class="ds-card-head">
+              <h3>Bảng màu thương hiệu &amp; Tâm lý thị giác</h3>
+              <span class="ds-hint">Bấm vào mã màu để sao chép</span>
+            </div>
+            <div class="swatches-grid">
+              <button class="swatch-item" type="button" data-hex="#149a8c">
+                <span class="swatch-color" style="background: #149a8c;"></span>
+                <div class="swatch-info">
+                  <strong>Primary Teal</strong>
+                  <code>#149a8c</code>
+                  <small>Tin cậy y tế &amp; dịu mắt</small>
+                </div>
+              </button>
+
+              <button class="swatch-item" type="button" data-hex="#1b3b5f">
+                <span class="swatch-color" style="background: #1b3b5f;"></span>
+                <div class="swatch-info">
+                  <strong>Secondary Navy</strong>
+                  <code>#1b3b5f</code>
+                  <small>Chuyên nghiệp &amp; vững chãi</small>
+                </div>
+              </button>
+
+              <button class="swatch-item" type="button" data-hex="#dc2626">
+                <span class="swatch-color" style="background: #dc2626;"></span>
+                <div class="swatch-info">
+                  <strong>Emergency SOS</strong>
+                  <code>#dc2626</code>
+                  <small>Cảnh báo phản xạ tức thì</small>
+                </div>
+              </button>
+
+              <button class="swatch-item" type="button" data-hex="#f8fafc">
+                <span class="swatch-color light-border" style="background: #f8fafc;"></span>
+                <div class="swatch-info">
+                  <strong>Light Surface</strong>
+                  <code>#f8fafc</code>
+                  <small>Nền sáng thoáng sạch sẽ</small>
+                </div>
+              </button>
+
+              <button class="swatch-item" type="button" data-hex="#0b1120">
+                <span class="swatch-color" style="background: #0b1120;"></span>
+                <div class="swatch-info">
+                  <strong>Dark Surface</strong>
+                  <code>#0b1120</code>
+                  <small>Chống chói khi dùng ban đêm</small>
+                </div>
+              </button>
+
+              <button class="swatch-item" type="button" data-hex="#10b981">
+                <span class="swatch-color" style="background: #10b981;"></span>
+                <div class="swatch-info">
+                  <strong>Healthy Success</strong>
+                  <code>#10b981</code>
+                  <small>Trạng thái an toàn &amp; hoàn thành</small>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Typography Card -->
+          <div class="ds-card reveal">
+            <div class="ds-card-head">
+              <h3>Hệ thống Typography</h3>
+              <span class="ds-badge">Phân cấp rõ nét</span>
+            </div>
+            <div class="type-specimen">
+              <div class="type-row">
+                <span class="type-label">Display / Heading — <code>Outfit</code></span>
+                <p class="type-sample-display">Aa Bb Cc • Sức Khỏe Thú Cưng 24/7</p>
+                <small>Đậm nét, thân thiện nhưng vẫn hiện đại cho tiêu đề lớn &amp; thẻ chỉ số.</small>
+              </div>
+              <div class="type-row">
+                <span class="type-label">Body / UI Controls — <code>Plus Jakarta Sans</code></span>
+                <p class="type-sample-body">Hướng dẫn sơ cứu từng bước rõ ràng, hỗ trợ đầy đủ dấu tiếng Việt dễ đọc trên
+                  màn hình nhỏ.</p>
+                <small>Khoảng chữ thoáng, tối ưu đọc nhanh thông tin y tế.</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ergonomics & Components Card -->
+          <div class="ds-card reveal">
+            <div class="ds-card-head">
+              <h3>Nguyên tắc Ergonomics &amp; UI</h3>
+              <span class="ds-badge">Mobile-First UI</span>
+            </div>
+            <ul class="ergonomics-list">
+              <li>
+                <strong>Vùng chạm tối thiểu 44×44px</strong>
+                <span>Mọi nút bấm, chip triệu chứng và input đều đạt chuẩn ngón tay chạm chính xác khi vội.</span>
+              </li>
+              <li>
+                <strong>Thumb-Zone Bottom Navigation</strong>
+                <span>5 tab điều hướng chính đặt ở cạnh dưới, nút SOS đặt chính giữa nổi bật để chạm bằng ngón
+                  cái.</span>
+              </li>
+              <li>
+                <strong>Bo góc mềm &amp; Phân tách thẻ rõ ràng</strong>
+                <span>Hệ thống bo góc 10px–28px kết hợp viền mảnh 1px giúp giảm cảm giác căng thẳng của app y tế.</span>
+              </li>
+              <li>
+                <strong>Hỗ trợ Dark Mode toàn phần</strong>
+                <span>Chuyển đổi mượt mà Sáng/Tối để bảo vệ mắt người dùng khi tra cứu cấp cứu vào ban đêm.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Showcase Section -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Giao diện hoàn chỉnh</span>
+          <h2>Trải nghiệm thực tế trên 8 màn hình tiêu biểu</h2>
+          <p>Ảnh chụp trực tiếp từ ứng dụng PetCare đã triển khai — bấm vào từng màn hình để phóng to kiểm tra chi tiết
+            bố cục và tương phản.</p>
+        </div>
+
+        <div class="showcase-filters reveal" role="tablist" aria-label="Lọc màn hình ứng dụng">
+          <button class="filter-btn active" data-filter="all">Tất cả (8)</button>
+          <button class="filter-btn" data-filter="health">Hồ sơ &amp; Sức khỏe</button>
+          <button class="filter-btn" data-filter="emergency">Cấp cứu &amp; AI</button>
+          <button class="filter-btn" data-filter="community">Bản đồ &amp; Cộng đồng</button>
+        </div>
+
+        <div class="showcase-grid" id="showcaseGrid">
+          <article class="screen-card reveal" data-category="health">
+            <div class="screen-thumb">
+              <img src="./assets/screen-pet-profile.png" alt="Màn hình Hồ sơ thú cưng" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Hồ sơ thú cưng đa chiều</h4>
+              <p>Phân cấp thông tin rõ ràng: ảnh đại diện, chỉ số cân nặng, màu lông, triệt sản và thẻ sổ y bạ.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="health">
+            <div class="screen-thumb">
+              <img src="./assets/screen-health.png" alt="Màn hình Sổ sức khỏe điện tử" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Sổ y bạ &amp; Empty State UX</h4>
+              <p>Thanh lọc theo loại hồ sơ kết hợp màn hình trạng thái trống (Empty State) kèm CTA định hướng.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="emergency">
+            <div class="screen-thumb">
+              <img src="./assets/screen-emergency.png" alt="Màn hình Cấp cứu SOS" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Trung tâm Cấp cứu SOS</h4>
+              <p>Banner cảnh báo độ tương phản cao, chip tình huống nhanh và checklist đánh số dễ làm theo.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="emergency">
+            <div class="screen-thumb">
+              <img src="./assets/screen-ai.png" alt="Màn hình Trợ lý AI Thú Y" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Trợ lý AI Thú Y tiếng Việt</h4>
+              <p>Giao diện chat quen thuộc, thanh gợi ý câu hỏi nhanh và nhãn lưu ý tham khảo y tế.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="community">
+            <div class="screen-thumb">
+              <img src="./assets/screen-locations.png" alt="Màn hình Định vị phòng khám thú y" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Cơ sở thú y &amp; GPS 24/7</h4>
+              <p>Thẻ địa điểm hiển thị khoảng cách, đánh giá sao, badge mở cửa 24/7 và 2 nút hành động lớn.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="health">
+            <div class="screen-thumb">
+              <img src="./assets/screen-growth.png" alt="Màn hình Phát triển và Timeline" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Phát triển &amp; Dòng thời gian</h4>
+              <p>Chuyển tab mượt mà trong hồ sơ thú cưng, kèm hộp lưu ý an toàn y tế màu vàng dịu.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="community">
+            <div class="screen-thumb">
+              <img src="./assets/screen-lostpet.png" alt="Màn hình Tìm thú cưng thất lạc" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Mạng lưới tìm thú lạc</h4>
+              <p>Thẻ báo mất nổi bật ảnh thú cưng, mức hậu tạ, nút gọi điện và nút xem Poster QR.</p>
+            </div>
+          </article>
+
+          <article class="screen-card reveal" data-category="community">
+            <div class="screen-thumb">
+              <img src="./assets/screen-community.png" alt="Màn hình Cộng đồng và Blog Video" loading="lazy" />
+            </div>
+            <div class="screen-meta">
+              <h4>Cộng đồng Blog &amp; Video</h4>
+              <p>Kết hợp bộ lọc định dạng (Tất cả / Video / Blog) và chip chủ đề dễ quét mắt.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section (2 Members ONLY: Đoàn Chí Dũng & Nguyễn Thái Lâm) -->
+    <section class="section section-muted" id="team">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nhóm Thực Hiện • Môn Thiết Kế UX/UI</span>
+          <h2>Thành viên thực hiện dự án</h2>
+          <p>Landing page và hồ sơ trình bày trải nghiệm sản phẩm PetCare được thiết kế và hoàn thiện bởi 2 thành viên.
+          </p>
+        </div>
+
+        <div class="team-grid-two">
+          <article class="team-card-lg reveal">
+            <div class="team-card-top">
+              <div class="team-avatar-lg">ĐCD</div>
+              <div>
+                <h3>Đoàn Chí Dũng</h3>
+                <span class="team-role">UX/UI Designer &amp; Frontend Development</span>
+              </div>
+            </div>
+            <p class="team-scope">
+              Xây dựng cấu trúc thông tin (IA), thiết kế giao diện Landing Page, chuẩn hóa Design System (Light/Dark
+              Mode, Typography, Components) và tích hợp trải nghiệm ứng dụng thực tế.
+            </p>
+            <div class="team-footer">
+              <a href="https://github.com/chidung7271" target="_blank" rel="noopener noreferrer" class="team-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56C20.22 21.38 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>github.com/chidung7271</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="team-card-lg reveal">
+            <div class="team-card-top">
+              <div class="team-avatar-lg alt">NTL</div>
+              <div>
+                <h3>Nguyễn Thái Lâm</h3>
+                <span class="team-role">UX Research, User Flow &amp; UI Showcase</span>
+              </div>
+            </div>
+            <p class="team-scope">
+              Nghiên cứu hành vi và nỗi đau của người nuôi thú cưng, xây dựng luồng trải nghiệm người dùng (User Flow),
+              kiểm thử khả năng sử dụng (Usability Testing) và hoàn thiện nội dung trình bày sản phẩm.
+            </p>
+            <div class="team-footer">
+              <a href="https://github.com/TLammmm" target="_blank" rel="noopener noreferrer" class="team-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56C20.22 21.38 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>github.com/TLammmm</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-text">
+            <span class="cta-eyebrow">Trải nghiệm thiết kế UX/UI trên sản phẩm thực tế</span>
+            <h2>Khám phá PetCare ngay hôm nay</h2>
+            <p>Dùng thử trực tiếp trên trình duyệt hoặc cài đặt lên màn hình chính điện thoại với đầy đủ chế độ Sáng/Tối
+              và chế độ Khách (Guest).</p>
+          </div>
+          <div class="cta-buttons">
+            <a href="https://petcare.chidung7271.id.vn" target="_blank" rel="noopener noreferrer"
+              class="btn btn-white btn-lg">
+              <span>Mở ứng dụng PetCare</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="https://github.com/chidung7271/vku-petcare" target="_blank" rel="noopener noreferrer"
+              class="btn btn-glass btn-lg">
+              <span>Xem Dự Án Trên GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/logo.png" alt="PetCare" class="footer-logo" />
+        <div>
+          <strong>PetCare — UX/UI Product Landing Page</strong>
+          <p>Healthy Pets • Happy Lives — Thực hiện bởi Đoàn Chí Dũng &amp; Nguyễn Thái Lâm.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://petcare.chidung7271.id.vn" target="_blank" rel="noopener noreferrer">Mở ứng dụng PetCare</a>
+        <a href="#design-system">Design System</a>
+        <a href="#showcase">Giao diện UI</a>
+        <a href="#top">Lên đầu trang ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback for color copy -->
+  <div id="copyToast" class="copy-toast" hidden>Đã sao chép mã màu!</div>
+
+  <!-- Lightbox Modal for Screenshots -->
+  <div id="lightboxModal" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Xem ảnh phóng to">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng xem ảnh">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+        alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
